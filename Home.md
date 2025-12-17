@@ -21,5 +21,4 @@ Welcome to the official developer documentation for the **365Connect Community**
 *   **Mobile**: Capacitor (iOS & Android)
 *   **Deployment**: GitHub Actions + GitHub Pages
 
----
-*Maintained by the 365Connect Community Team.*
+
